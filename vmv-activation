@@ -41,7 +41,13 @@
             "hwid": "4725-ACE6-844A-3195",
             "issued_at": "2026-07-05T07:26:13.714566",
             "expires_at": "Permanent"
+        },
+        {
+            "client_name": "19C45A7DFEC426B79B1315BC7F16225D",
+            "hwid": "UNKNOWN-HWID-211929774321543",
+            "issued_at": "2026-09-29T01:33:56.540259",
+            "expires_at": "Permanent"
         }
     ],
-    "signature": "HLUqoiyxloL5eBuMx3FrQ5FLpeaM7t7bK+we8IbPNSfcPXeFuwghBhTzzuYNVD2Q7ebMxctYZih5zsbga2fn1zjavo/JNdXoMTvJQ7FJE7egrTWpnc/Gc6UBj3YP57Iv3+u/jNgpEMQagW1WuljvhiA4IPFqsu3TdTP5Onn88rQ="
+    "signature": "Qn/yxT69Q/rUkZFBov0yNWTu7xQjZ7Xd8rYS6gehDqWdn35QkhnFHtVD2DyfFBVczrPvYX4ZXgW5ZPrvmxiIrVUueEjbR9s5DWEeVK9eEOEGv4QVSp41fJa8Fi6SpYVtdch/OEgg8XFXs0fR9cNIpuy7vVCyxUHt499ljW2oaH0="
 }
