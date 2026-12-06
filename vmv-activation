@@ -2,7 +2,7 @@
     "licenses": [
         {
             "client_name": "19D46456",
-            "hwid": "B5FF-F140-146F-14C9",
+            "hwid": "BA68-2057-D555-01CF",
             "issued_at": "2026-06-30T03:07:32.590456",
             "expires_at": "Permanent"
         },
@@ -49,5 +49,5 @@
             "expires_at": "Permanent"
         }
     ],
-    "signature": "XcTknyOJTfS3YMqr/9cefUzaDRbzESopDGIfpPXRW4cAWQx5R3mqyuxDNQ9j9vZhbAmJDOmyEufXXp7YI5XkteP+xLigni0Un0TjuXDXxrxgaIx6xemvHojdC9qTlykVS2KPHJzXGVsTSn2drPK976xf70ud6yBDoSONIba5lsw="
+    "signature": "JEJkJ/krDf6oZFL0onCzkm2AzZxqKsVYSQ9OFPZ093wW4s7BZ+SEprNCu98nrRkdSh9Rklw8wR+cvZVtxlwZOlNeqQ55fd6cxSQz+mQLXq84C597Kv/3nJ16ckzVep4JaPggGYMRVEfGGykrjBnx+OL8F9OIt6H4QRLf1p0sWU0="
 }
